@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="tom.png">
+</head>
+<body>
+    <header>
+
+         <header>
+        <nav class="navbar">
+        <h2>TOM AND JERRY INFANT PRIMARY SCHOOL</h2>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <button class="button-nav"><a href="register.html">REGISTER</a></button>
+            <button class="button-nav"><a href="login.html">LOGIN</a></button>
+        </ul>
+      </nav>
+      </header>
+     </header>
+     <main>
+
+        <form class="form" onsubmit="form(); return false;">
+            <h2 class="heading-form">REGISTER</h2>
+            <br>
+            <label for="fullname">Full Name</label>
+            <br>
+            <input type="text" id="fullname" name="fullname" placeholder="full Name" class="input-form" >
+            <br>
+            
+            <br>
+            <label for="reg_number">Registration Number</label>
+            <br>
+            <input type="text" id="registrationnumber" name="registrationnumber" placeholder="Registration Number" class="input-form" >
+            <br>
+            
+            <br>
+            <label for="email">Email</label>
+            <br>
+            <input type="email" id="email" name="email" placeholder="Email" class="input-form" >
+            <br>
+            
+            <br>
+
+            <label for="gender">Gender</label>
+            <br>
+            <select name="gender" id="gender" class="input2">
+                <option>Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="Rather not say">Other</option>
+            </select>
+
+            <br>
+            
+            <br>
+            <label for="">Course</label>
+            <br>
+            
+            <select name="course" id="course" class="input-course" >
+                <option>Select Course</option>
+                <option value="computer">Bacherlor in Computer Science</option>
+                <option value="science">Bacherlor in Science of information Technology</option>
+                <option value="arts">Bacherlor in Arts</option>
+                <option value="business">Bacherlor in Business Administration</option>
+                <option value="">diploma in computer science</option>
+                <option value=""> diploma in staying around </option>
+            </select>
+            <br>
+            
+            <br>
+            <label for="year">Year Of Study</label>
+            <br>
+            
+            <select name="year" id="year" class="input2" >
+                <option>Select Year</option>
+                <option value="first">First Year</option>
+                <option value="second">Second Year</option>
+                <option value="third">Third Year</option>
+                <option value="fourth">Fourth Year</option>
+                </select>
+            <br><br>
+
+            <label for="password">Password</label>
+            <br>
+            <input type="password" id="password" name="password" placeholder="Password" class="input-form"><input onclick="show()" class="input-check" type="radio">
+            <br>
+
+            <br>
+            <label for="confirm_password">Confirm Password:</label>
+            <br>
+            <input type="password" id="confirmpassword" name="confirm_password" placeholder="Confirm password" class="input-form" ><input type="radio" class="input-check" onclick="confirmShow()">
+            <br>
+            <p id="message"></p>
+            <br>
+            <button class="button-form" type="submit">SIGN IN</button>
+            <br>
+            
+            <br>
+            <p class="form-text">Login below if you already have an account</p>
+            <button class="button-form" type=""><a href="login.html">LOGIN</a></button>
+             <p id="text"></p>
+        </form>
+       
+    </main>
+       <footer>
+        <span>
+        <h3>Contact Us</h3>
+        <P>P.O BOX.5437.Kampala.Uganda</P>
+        <p>Phone: +256708289650</p>
+        <p>Email:tomandjerry@gmail.com</p>
+
+        </span>
+      
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
