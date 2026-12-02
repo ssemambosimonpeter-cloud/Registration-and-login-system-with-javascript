@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="tom.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+        <h2>TOM AND JERRY INFANT PRIMARY SCHOOL</h2>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <button class="button-nav" ><a href="register.html">REGISTER</a></button>
+            <button class="button-nav" ><a href="login.html">LOGIN</a></button>
+        </ul>
+     </nav>
+    </header>
+    <main>
+        <form class="form-login" onsubmit="formFunction(); return false;">
+            <h2>LOGIN</h2>
+            <label for="username">Username</label>
+            <br>
+            <input class="input-login" type="text" placeholder="Username" id="username" >
+            <br><br>
+            <label for="password">Password</label>
+            <br>
+            <input class="input-login" type="password" placeholder="Password" id="password" ><input id="input-radio" type="radio" onclick="loginShow()" >
+            <br>
+            <p id="text" ></p>
+            <button class="button-login" type="submit">LOGIN</button>
+            <br>
+            <p>If you dont have an account please<br> signin before proceding</p>
+    
+            <button class="button-login" ><a href="register.html">SIGN IN</a></button>
+        </form>
+
+    </main>
+
+       <footer>
+        <span>
+        <h3>Contact Us</h3>
+        <P>P.O BOX.5437.Kampala.Uganda</P>
+        <p>Phone: +256708289650</p>
+        <p>Email:tomandjerry@gmail.com</p>
+
+        </span>
+      
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
